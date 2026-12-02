@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe BFS and DFS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Tic-Tac-Toe</h1>
+  <p id="status">Press Start to begin.</p>
+  <div class="buttons">
+    <button id="startButton">Start</button>
+    <button id="restartButton">Restart</button>
+    <button id="undoButton">Undo</button>
+  </div>
+  <div class="board" aria-label="Tic-Tac-Toe board">
+    <button class="square" data-row="0" data-col="0" aria-label="Row 1, column 1"></button>
+    <button class="square" data-row="0" data-col="1" aria-label="Row 1, column 2"></button>
+    <button class="square" data-row="0" data-col="2" aria-label="Row 1, column 3"></button>
+    <button class="square" data-row="1" data-col="0" aria-label="Row 2, column 1"></button>
+    <button class="square" data-row="1" data-col="1" aria-label="Row 2, column 2"></button>
+    <button class="square" data-row="1" data-col="2" aria-label="Row 2, column 3"></button>
+    <button class="square" data-row="2" data-col="0" aria-label="Row 3, column 1"></button>
+    <button class="square" data-row="2" data-col="1" aria-label="Row 3, column 2"></button>
+    <button class="square" data-row="2" data-col="2" aria-label="Row 3, column 3"></button>
+    <div id="winLine" class="win-line"></div>
+  </div>
+  <div class="buttons search-buttons">
+    <button id="bfsButton">Run BFS</button>
+    <button id="dfsButton">Run DFS</button>
+    <button id="outcomesButton">Count Outcomes (DFS)</button>
+  </div>
+  <p id="searchResult" aria-live="polite"></p>
+  <script src="index.js"></script>
+</body>
+</html>
+
