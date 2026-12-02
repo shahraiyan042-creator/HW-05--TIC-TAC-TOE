@@ -1,20 +1,19 @@
 # Tic-Tac-Toe with BFS and DFS
 
-Extract the project folder and open `index.html` in a browser to play. The game files in `html-visualizer` must stay together. Press Start to begin, or Restart to clear the board and start a new round. The project uses plain JavaScript, HTML, and CSS.
-
-## Part 1C features
-
-1. Undo with a stack
-2. Highlight the winning line
-3. Outcome counter using DFS
+Press Start to play. Restart clears the board and starts a new game.
 
 ## Part 1B answers
 
-### Why do BFS and DFS visit the same number of states? What is different about the order?
+### Why do BFS and DFS visit the same number of states? What is different about their order?
 
-BFS and DFS visit the same number of reachable board states because they both search the same game tree and keep a set of states already visited. BFS visits states level by level, while DFS follows one path as far as possible before returning to another path.
+A) BFS checks the boards one move at a time. DFS follows one path, then goes back and tries another move. They check the same possible boards, so they visit the same number.
 
 ### Why does the code keep a visited Set, and what is stored in it?
 
-The Set prevents the search from processing the same board more than once. It stores a JSON string made from the nine board cells, with `x`, `o`, and `null` values, as a key for each board state.
+B) I use a Set to remember boards that were already checked. Each board is saved as text so the search can tell if it has seen it before.
 
+## Part 1C features
+
+1. **Outcome counter using DFS:** DFS uses a stack to look through possible future moves. It counts the finished boards as X wins, O wins, or draws.
+2. **Highlight the winning line:** After `checkWinner` finds three matching squares, the game draws a red line through them and shows the winner in red text.
+3. **Polish the page:** I used CSS to give the page a light background, center the board, make X and O bigger and formatted the text.
