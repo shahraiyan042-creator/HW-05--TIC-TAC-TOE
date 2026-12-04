@@ -1,6 +1,6 @@
 # Tic-Tac-Toe with BFS and DFS
 
-Press Start to play. Restart clears the board and starts a new game.
+Press Start to play. Must restart after each match ends.
 
 ## Part 1B answers
 
