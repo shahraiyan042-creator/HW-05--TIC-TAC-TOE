@@ -1,5 +1,8 @@
 # Tic-Tac-Toe with BFS and DFS
-Must download and extract source file . Open index.html to open Tic-Tac-Toe locally in the browser.
+
+Open Live Link : https://shahraiyan042-creator.github.io/HW-05--TIC-TAC-TOE/
+
+Or, to run locally on PC : Must download and extract source file . Open index.html to open Tic-Tac-Toe locally in the browser.
 
 Press Start to play. Must restart after each match ends.
 
